@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Being your Bestie — Ponmani × Appu</title>
+  <meta name="description"
+    content="An interactive dark-sky cinematic story written by Ponmani for Annamol (Appu)." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700&family=Caveat:wght@600;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Full-screen Live Starfield, Cursor Spotlight & Interactive Ripple Canvas -->
+  <canvas id="cinemaSky" class="cinema-sky" aria-hidden="true"></canvas>
+  <div id="cursorGlow" class="cursor-glow" aria-hidden="true"></div>
+  <!-- Subtle Filmic Grain & Vignette matching reference image mood -->
+  <div class="cinema-grain" aria-hidden="true"></div>
+  <div class="cinema-vignette" aria-hidden="true"></div>
+
+  <!-- Full-Viewport Interactive Dark Stage (ZERO cards, ZERO tabs, NO auto-skip) -->
+  <main id="cinemaStage" class="cinema-stage">
+
+    <!-- Minimal Corner Controls (music + global skip -> + replay) -->
+    <header class="cinema-hud">
+      <div class="hud-actions hud-actions-end">
+        <button type="button" id="musicBtn" class="ghost-icon-btn" aria-label="Toggle music">♪</button>
+        <button type="button" id="skipGlobalBtn" class="ghost-icon-btn ghost-skip-btn" aria-label="Skip to next section" title="Skip to next section">-&gt;</button>
+        <button type="button" id="replayTopBtn" class="ghost-icon-btn" aria-label="Restart story">↻</button>
+      </div>
+    </header>
+
+    <!-- Parallax Animated Scenery Layer -->
+    <div id="worldMount" class="world-mount"></div>
+
+    <!-- Floating Interactive Props & Catchable Memories -->
+    <div id="interactiveLayer" class="interactive-layer"></div>
+
+    <!-- Live Chat Messages (Long-Distance Moments) -->
+    <div id="chatLayer" class="chat-layer"></div>
+
+    <!-- Transparent Realistic Character Layer -->
+    <div id="characterStage" class="character-stage"></div>
+
+    <!-- Vivid Story Narration + User-Controlled Next Button -->
+    <section class="story-overlay" aria-live="polite">
+      <div id="narrationBlock" class="narration-block"></div>
+      <div class="story-controls">
+        <button type="button" id="prevActBtn" class="subtle-back-btn hidden" aria-label="Previous moment">←</button>
+        <button type="button" id="nextActBtn" class="cinematic-next-btn">
+          <span id="nextActLabel">Continue →</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Whisper Toast (appears when tapping anywhere interactive) -->
+    <div id="whisperToast" class="whisper-toast hidden"></div>
+
+    <!-- Floating Lanterns / Stardust Bursts -->
+    <div id="lanternLayer" class="lantern-layer" aria-hidden="true"></div>
+  </main>
+
+  <!-- 1st Screenplay: Opening Screen -->
+  <div id="introCurtain" class="intro-curtain">
+    <div class="intro-glow"></div>
+    <svg class="intro-crescent" viewBox="0 0 120 120" aria-hidden="true">
+      <path d="M68 24 A34 34 0 1 0 92 78 A27 27 0 1 1 68 24 Z" fill="#FCE6BC"/>
+    </svg>
+
+    <div class="intro-duo">
+      <img src="characters/duo-saree.png" alt="Ponmani and Annamol (Appu)" class="intro-duo-3d" />
+    </div>
+
+    <p class="intro-para">
+      Somewhere between loud corridor laughs, shared lunches, endless late-night texts, and stubborn little fights,
+      you became my favorite person to do life with. No matter how far apart we stand, my heart still saves every story for you, Appu.
+    </p>
+
+    <button type="button" id="playFilmBtn" class="play-film-btn">
+      lets start our story
+    </button>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="characters.js"></script>
+  <script src="scenes.js"></script>
+  <script src="audio.js"></script>
+  <script src="film.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,23 @@
+HIBESTIE — Remaining Custom 3D Images Checklist (Pending Image Capacity Reset)
+All slots already work automatically in film.js with smooth fallbacks!
+
+Completed today (3D transparent PNGs in HIBESTIE/characters/):
+[x] duo-school.png         — 6th Std, VK School
+[x] duo-college.png        — Fallback college duo
+[x] duo-saree.png          — Opening screen, Slaying in sarees tab, Out of State, Finale
+[x] ponmani-texting-3d.png — Tough Time (facing left, texting across cities)
+[x] appu-texting-3d.png    — Tough Time (facing right, texting across cities)
+[x] ponmani-college-3d.png — During college time (Ponmani alone searching left↔right)
+[x] ponmani-home-3d.png    — Tiruppur home section (Ponmani hand on heart with phone)
+[x] appu-college-3d.png    — Individual 3D Appu near BSc IT classroom door
+[x] appu-hyderabad-3d.png  — Individual 3D Appu moving to Hyderabad with suitcase
+[x] atr-corridor.png       — 3D duo walking arm-in-arm laughing in corridor
+[x] atr-dance.png          — 3D duo joyfully dancing during college festival
+[x] atr-lunch.png          — 3D duo sitting cross-legged sharing small round steel tiffins
+
+Pending (generate tomorrow when capacity returns, cut out on pure #FFFFFF white bg):
+[ ] atr-canteen.png        — 3D duo enjoying steaming chai & snacks together
+[ ] atr-bus.png            — 3D duo waving/chatting standing near evening college bus
+
+Reference face/style image for all pending generations:
+C:\Users\Ponmani\.gemini\antigravity\brain\c11d9037-49f6-4f76-9ca6-2faf4c1e614a\college_besties_3d_duo_1798459940920.jpg
